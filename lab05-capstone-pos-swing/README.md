@@ -28,3 +28,19 @@ java -cp out Main
 ```
 
 > **หมายเหตุ:** ควรรันคำสั่งจากภายในโฟลเดอร์ `lab05-capstone-pos-swing` เพื่อให้ไฟล์ประวัติการขายถูกสร้างและอ่านจาก `data/sales_history.csv` โดยอัตโนมัติ
+
+---
+
+## ภาพหน้าจอการทำงาน (Screenshots)
+
+### 1. หน้าต่างเริ่มต้นของโปรแกรม Coffee POS (Java Swing)
+![Lab 05 Initial POS Window](./screenshots/01_initial_pos_window.png)
+
+### 2. การเพิ่มรายการ Beverage และ Bakery พร้อมคำนวณส่วนลดอัตโนมัติในตาราง `JTable`
+![Lab 05 Populated Order Table](./screenshots/02_order_populated_table.png)
+
+### 3. การสลับตัวเลือกอัตโนมัติตามประเภทสินค้า (Bakery เปิดใช้งาน `Warm Up` และปิด `Size/Iced`)
+![Lab 05 Bakery Options and Row Selection](./screenshots/03_bakery_options_and_selection.png)
+
+### 4. หน้าต่างแสดงประวัติการขายจากไฟล์ `data/sales_history.csv`
+![Lab 05 Sales History CSV](./screenshots/04_sales_history_csv.png)

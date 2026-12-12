@@ -223,8 +223,8 @@ public class CoffeePosFrame extends JFrame {
         actionPanel.add(historyButton);
         actionPanel.add(checkoutButton);
 
-        bottomPanel.add(summaryPanel, BorderLayout.WEST);
-        bottomPanel.add(actionPanel, BorderLayout.EAST);
+        bottomPanel.add(summaryPanel, BorderLayout.NORTH);
+        bottomPanel.add(actionPanel, BorderLayout.SOUTH);
         rootPanel.add(bottomPanel, BorderLayout.SOUTH);
 
         // --- Event Listeners ---

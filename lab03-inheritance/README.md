@@ -66,3 +66,16 @@ classDiagram
 javac -d out src/*.java
 java -cp out Main
 ```
+
+---
+
+## ภาพหน้าจอการทำงาน (Screenshots)
+
+### 1. ผลการคอมไพล์และรันโปรแกรม (Order Summary รวม Beverage & Bakery)
+![Lab 03 Compile and Run](./screenshots/01_compile_and_run.png)
+
+### 2. โค้ด `Beverage.java` (`extends MenuItem`, `super(...)`, `@Override`)
+![Lab 03 Beverage Inheritance](./screenshots/02_beverage_inheritance.png)
+
+### 3. โค้ด `Bakery.java` (`extends MenuItem`, `super(...)`, `@Override`)
+![Lab 03 Bakery Inheritance](./screenshots/03_bakery_inheritance.png)
