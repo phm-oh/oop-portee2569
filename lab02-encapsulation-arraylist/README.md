@@ -29,3 +29,19 @@
 javac -d out src/*.java
 java -cp out Main
 ```
+
+---
+
+## ภาพหน้าจอการทำงาน (Screenshots)
+
+### 1. การเพิ่มรายการสินค้าและสรุปยอดเริ่มต้น
+![Lab 02 Initial Order](./screenshots/01_initial_order.png)
+
+### 2. การค้นหา แก้ไขจำนวน และลบรายการสินค้า
+![Lab 02 Search and Remove](./screenshots/02_search_and_remove.png)
+
+### 3. การทดสอบ Encapsulation Validation (`IllegalArgumentException`)
+![Lab 02 Validation Exceptions](./screenshots/03_validation_exceptions.png)
+
+### 4. โค้ด `OrderManager.java` (การห่อหุ้ม `ArrayList<MenuItem>`)
+![Lab 02 OrderManager](./screenshots/04_encapsulation_validation.png)
