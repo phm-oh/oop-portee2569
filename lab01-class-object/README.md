@@ -43,3 +43,16 @@ K001   | Butter Croissant     | Bakery     |     55.00 |   3 |    165.00
 GRAND TOTAL:                                                  400.00 THB
 ========================================================================
 ```
+
+---
+
+## ภาพหน้าจอการทำงาน (Screenshots)
+
+### 1. ผลการคอมไพล์และรันโปรแกรม
+![Lab 01 Compile and Run](./screenshots/01_compile_and_run.png)
+
+### 2. โค้ด `MenuItem.java` (Overloaded Constructors & Methods)
+![Lab 01 MenuItem Constructors](./screenshots/02_menuitem_constructors.png)
+
+### 3. โค้ด `Main.java` (การสร้างอ็อบเจกต์และพิมพ์ใบเสร็จ)
+![Lab 01 Main Receipt](./screenshots/03_main_receipt.png)
